@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Pune Book Depot</title>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg navbar-dark bg-primary">
+<div class="container">
+  <a class="navbar-brand" href="#">Pune Book Depot</a>
+<button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+  <span class="navbar-toggler-icon"></span>
+</button>
+  <div class="collapse navbar-collapse" id="navbarNav">
+<ul class="navbar-nav">
+  <li class="nav-item">
+<a class="nav-link active" href="#" data-cat="all">All Books</a>
+  </li>
+<li class="nav-item">
+  <a class="nav-link" href="#" data-cat="fiction">Fiction</a>
+</li>
+  <li class="nav-item">
+<a class="nav-link" href="#" data-cat="non-fiction">Non-fiction</a>
+  </li>
+<li class="nav-item">
+  <a class="nav-link" href="#" data-cat="academic">Academic</a>
+</li>
+  </ul>
+</div>
+  </div>
+</nav>
+
+<div class="container mt-4">
+  <div class="row">
+<div class="col-lg-8">
+  <h2 class="mb-4 t-hdr">Available Books</h2>
+<div class="row" id="b-lst">
+  <div class="col-md-6 col-lg-4 mb-4 b-item">
+<div class="card h-100 b-crd">
+  <img src="" class="c-img" alt="Book Cover">
+<div class="card-body">
+  <h5 class="card-title">The Great Novel</h5>
+<p class="card-text b-cat"><strong>Category:</strong> Fiction</p>
+  <p class="card-text"><strong>Price:</strong> ₹499</p>
+<button class="btn btn-primary add-b" data-id="1" data-titl="The Great Novel" data-pr="499">Add to Cart</button>
+  </div>
+</div>
+  </div>
+<div class="col-md-6 col-lg-4 mb-4 b-item">
+  <div class="card h-100 b-crd">
+<img src="" class="c-img" alt="Book Cover">
+  <div class="card-body">
+<h5 class="card-title">Science Fundamentals</h5>
+  <p class="card-text b-cat"><strong>Category:</strong> Academic</p>
+<p class="card-text"><strong>Price:</strong> ₹799</p>
+  <button class="btn btn-primary add-b" data-id="2" data-titl="Science Fundamentals" data-pr="799">Add to Cart</button>
+</div>
+  </div>
+</div>
+  <div class="col-md-6 col-lg-4 mb-4 b-item">
+<div class="card h-100 b-crd">
+  <img src="" class="c-img" alt="Book Cover">
+<div class="card-body">
+  <h5 class="card-title">History of India</h5>
+<p class="card-text b-cat"><strong>Category:</strong> Non-fiction</p>
+  <p class="card-text"><strong>Price:</strong> ₹599</p>
+<button class="btn btn-primary add-b" data-id="3" data-titl="History of India" data-pr="599">Add to Cart</button>
+  </div>
+</div>
+  </div>
+<div class="col-md-6 col-lg-4 mb-4 b-item">
+  <div class="card h-100 b-crd">
+<img src="" class="c-img" alt="Book Cover">
+  <div class="card-body">
+<h5 class="card-title">Programming Basics</h5>
+  <p class="card-text b-cat"><strong>Category:</strong> Academic</p>
+<p class="card-text"><strong>Price:</strong> ₹899</p>
+  <button class="btn btn-primary add-b" data-id="4" data-titl="Programming Basics" data-pr="899">Add to Cart</button>
+</div>
+  </div>
+</div>
+  <div class="col-md-6 col-lg-4 mb-4 b-item">
+<div class="card h-100 b-crd">
+  <img src="" class="c-img" alt="Book Cover">
+<div class="card-body">
+  <h5 class="card-title">Mystery Tales</h5>
+<p class="card-text b-cat"><strong>Category:</strong> Fiction</p>
+  <p class="card-text"><strong>Price:</strong> ₹449</p>
+<button class="btn btn-primary add-b" data-id="5" data-titl="Mystery Tales" data-pr="449">Add to Cart</button>
+  </div>
+</div>
+  </div>
+<div class="col-md-6 col-lg-4 mb-4 b-item">
+  <div class="card h-100 b-crd">
+<img src="" class="c-img" alt="Book Cover">
+  <div class="card-body">
+<h5 class="card-title">Biography of a Leader</h5>
+  <p class="card-text b-cat"><strong>Category:</strong> Non-fiction</p>
+<p class="card-text"><strong>Price:</strong> ₹699
+  <button class="btn btn-primary add-b mt-3" data-id="6" data-titl="Biography of a Leader" data-pr="699">Add to Cart</button>
+</div>
+  </div>
+</div>
+  </div>
+</div>
+
+<div class="col-lg-4">
+  <div class="card">
+<div class="card-header bg-primary text-white">
+  <h4 class="mb-0">Shopping Cart</h4>
+</div>
+  <div class="card-body">
+<div id="c-itm">
+  <p class="text-muted">Your cart is empty</p>
+</div>
+  <hr>
+<div class="d-flex justify-content-between">
+  <h5>Total:</h5>
+<h5 id="tot-p">₹0</h5>
+  </div>
+<button class="btn btn-success w-100 mt-3" id="chk-b">Checkout</button>
+  <button class="btn btn-outline-danger w-100 mt-2" id="clr-b">Clear Cart</button>
+</div>
+  </div>
+</div>
+  </div>
+</div>
+
+<footer class="mt-5 py-3 bg-light">
+  <div class="container text-center">
+made by Atharva Zope(123B1D067)
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
